@@ -5,7 +5,6 @@
   },
   "dependencies": {
     "hono": "^5.0.0"
-    
   },
   "devDependencies": {
     "@hono/cli": "^1.0.0",
